@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HubSpace | Temukan Ruang Produktifmu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-primary-container": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9fa",
+                    "surface-container": "#edeeef",
+                    "surface-tint": "#0057ce",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#00522f",
+                    "tertiary-fixed-dim": "#77da9f",
+                    "on-primary-fixed-variant": "#00419e",
+                    "surface-dim": "#d9dadb",
+                    "outline": "#727787",
+                    "secondary-fixed": "#dbe4ed",
+                    "outline-variant": "#c2c6d8",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#002110",
+                    "on-surface-variant": "#424655",
+                    "primary-container": "#0d6efd",
+                    "on-background": "#191c1d",
+                    "inverse-primary": "#b1c5ff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#d8e1ea",
+                    "on-secondary-container": "#5b646b",
+                    "inverse-surface": "#2e3132",
+                    "surface-variant": "#e1e3e4",
+                    "primary": "#0057cd",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-surface": "#191c1d",
+                    "on-primary-fixed": "#001946",
+                    "on-secondary-fixed": "#141d23",
+                    "tertiary-container": "#198754",
+                    "on-primary": "#ffffff",
+                    "secondary": "#575f67",
+                    "surface-container-low": "#f3f4f5",
+                    "secondary-fixed-dim": "#bfc8d0",
+                    "surface": "#f8f9fa",
+                    "on-secondary-fixed-variant": "#3f484f",
+                    "tertiary": "#006c40",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-fixed": "#dae2ff",
+                    "tertiary-fixed": "#93f7ba",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "0.5rem",
+                    "stack-lg": "2rem",
+                    "container-max-width": "1320px",
+                    "section-padding": "5rem",
+                    "gutter": "1.5rem",
+                    "stack-md": "1rem"
+            },
+            "fontFamily": {
+                    "h3": ["Inter"],
+                    "h1": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "h2": ["Inter"],
+                    "h1-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .spinner { animation: spin 1s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-surface shadow-sm sticky top-0 z-50">
+<nav class="flex justify-between items-center h-20 px-gutter w-full max-w-container-max-width mx-auto">
+<div class="text-h3 font-h3 text-primary">HubSpace</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Cari Ruang</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-200" href="#">Tentang Kami</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 font-body-md text-body-md text-secondary hover:text-primary transition-colors">Masuk</button>
+<button class="px-5 py-2 bg-primary text-on-primary rounded-lg font-body-md text-body-md hover:opacity-90 transition-opacity">Daftar</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-section-padding overflow-hidden">
+<div class="max-w-container-max-width mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Hero Content -->
+<div class="lg:col-span-7 z-10">
+<span class="inline-block px-3 py-1 mb-4 bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps">PRODUKTIVITAS TANPA BATAS</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-6 max-w-2xl">
+                        Temukan Ruang Produktifmu di Mana Saja
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-xl">
+                        HubSpace membantu mahasiswa dan freelancer menemukan cafe atau coworking space terbaik untuk fokus bekerja. Nikmati koneksi stabil dan atmosfer kerja yang nyaman.
+                    </p>
+<!-- Search Card Component -->
+<div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-outline-variant max-w-2xl">
+<label class="block font-h3 text-h3 text-on-surface mb-4">Cari Lokasi Terdekat</label>
+<div class="flex flex-col md:flex-row gap-3">
+<div class="relative flex-grow">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-secondary material-symbols-outlined">search</span>
+<input class="w-full pl-12 pr-4 py-3 border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Masukkan lokasi Anda sekarang..." type="text"/>
+</div>
+<!-- State-aware Button -->
+<button class="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-on-primary rounded-lg font-body-md font-semibold hover:opacity-90 transition-all min-w-[200px]" id="locationBtn" onclick="handleLocation()">
+<span class="material-symbols-outlined" data-icon="geo-alt" id="btnIcon">location_on</span>
+<span id="btnText">Deteksi Lokasi Saya</span>
+</button>
+</div>
+<!-- Revealed Area -->
+<div class="hidden mt-4 pt-4 border-t border-outline-variant animate-in fade-in duration-500" id="searchReveal">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-sm text-body-sm">Koordinat berhasil ditemukan: -6.2088, 106.8456</span>
+</div>
+<button class="w-full md:w-auto px-8 py-3 bg-primary text-on-primary rounded-lg font-body-md font-bold shadow hover:shadow-lg transition-all">
+                                    Cari Sekarang
+                                </button>
+</div>
+</div>
+</div>
+<div class="mt-8 flex gap-6 text-secondary">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">wifi</span>
+<span class="font-body-sm">WiFi Cepat</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">coffee</span>
+<span class="font-body-sm">Suasana Nyaman</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">battery_charging_full</span>
+<span class="font-body-sm">Banyak Colokan</span>
+</div>
+</div>
+</div>
+<!-- Hero Image (Bento style) -->
+<div class="lg:col-span-5 grid grid-cols-2 gap-4 h-[500px]">
+<div class="col-span-2 rounded-xl overflow-hidden shadow-sm h-64">
+<img class="w-full h-full object-cover" data-alt="A brightly lit, modern coworking space with large windows and minimalist white furniture. The interior is professional and clean, featuring people working quietly on laptops. Soft natural sunlight floods the room, creating an atmosphere of calm productivity in a premium light-mode UI style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr2Q9eBy8Jwq64reO-WXxEsaoeCEElnBJHXGDn5bM_kft-IbQ0ZmdXocmtq3MiLggxgGIVz4-Eehb0lcL307mKS3hDIN5QDoCUzNtNO9j85hRa6fIVyU1Pwl-foyq1GXiOIKgMQYmDL61roAD0U7fJ3hpPMQBzf3X-g6N0FdE1HjU3O-DBrEHH_c_h8GqVOgJYrYOfJcVV4wGlM5oI2pWLUj-Ozig6yZJpmzej7AZMDufjmDKcDu_D5zgm4tGeRI2DxfAXMf2SO5-x"/>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A cozy, high-end cafe interior designed for remote work. Rich wooden tables, industrial lighting, and artisanal coffee setups are visible. The environment is organized and peaceful, utilizing a professional corporate modern aesthetic with white and gray tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRV7VF1H_DwTAatBjz19IaX8pouk4T-jmPZXg1T1vgQAFpzlAwTn4BX_jVWQYvolrbpweAwhx5WFljC248Do92ugEhJp-fdLeFfCBYCxpRIz7UN0gk97rQHBv0Wg2eSGQSc1lRrHVEddg5DESipRZBCs2FwYc_fZhfQ1Ps6NffGT6c7_7OBUxPI9hXHPLOlRuVI5_8OIF4wgSrsm7SIBmPLYpFp7ttWDznoMRsXN2CdCiSqaABUXLga9CVi2thFxEVI2J85ctjht6v"/>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Detail shot of a clean desk setup with a modern laptop, a steaming cup of coffee, and small potted plants. The lighting is soft and airy, emphasizing a high-quality, clutter-free workspace environment for freelancers and digital nomads." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3uR81inW9llQTz2tK879HdtIqC4n-3T3ZcNJ3vd_DzKlFIRjQGHQbMEsXyG7rmbLJX7v57pMxqI7W9Y2YN2V9051903MwSOsIvA9CWkTQ4Kr_GryaqvgFDchAfNPxjCjkySNV3Vtxoo-6d_JDXNIPZ03NMu7QfBJEnQVmRpl1Y4nLZOfDFLNp-j1ie8ibEd0KcP0qDGY4JkrYPEbYqmUC6EzSFdhUsVfCcrxPKcy_3YlKv6KgTGf-9Rzkc0r-MZH2P7_8PMclc8tB"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="bg-white/90 backdrop-blur-sm p-4 rounded-lg shadow-lg text-center">
+<p class="text-primary font-bold text-h3">250+</p>
+<p class="text-on-surface text-body-sm">Partner Ruang</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Search results / Featured Sections -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface mb-2">Workspace Populer</h2>
+<p class="font-body-md text-body-md text-secondary">Pilihan terbaik minggu ini berdasarkan rating pengguna.</p>
+</div>
+<a class="text-primary font-bold hover:underline flex items-center gap-1" href="#">
+                        Lihat Semua <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow transition-all group border border-outline-variant">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium executive office suite with ergonomic chairs and glass partitions. The lighting is cool and professional, with a view of a city skyline. The image is crisp and clean, reflecting a high-efficiency corporate workspace environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtOA0uBD_tHe75SX0rLt1tDkoq38Z9-iqNU2MpaMFJU7yTI4l4Jk0bQScLsHAhUqs9VzJuJfX9wz23i_TgLiZnRFnZhfXwnpJJy0c_MPw2KIGTzZZiiOG-e9C01T1BGZQaI0rTyMJW80fYkbJ4B-cZGeND9TTELGyU_VGvlU9DJKoNYiFEz79uzN02WorEif2GetOQ-lOE2DR0tbu4V3kiUijdlFyB8AJPrG1iLFf6TDSrI8wnH7erBrNC9nFUPi5pSHE0fikicTWM"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-body-sm font-bold flex items-center gap-1">
+<div class="w-2 h-2 bg-tertiary-container rounded-full"></div>
+                                Available Today
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-on-surface">The Loft Sudirman</h3>
+<div class="flex items-center gap-1 text-on-surface font-bold">
+<span class="material-symbols-outlined text-primary scale-75" style="font-variation-settings: 'FILL' 1;">star</span>
+                                    4.9
+                                </div>
+</div>
+<p class="text-secondary font-body-sm text-body-sm mb-4">Jl. Jend. Sudirman No. 10, Jakarta Pusat</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">High-speed WiFi</span>
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Private Pod</span>
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Parking</span>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-bold text-h3">Rp 75k</span>
+<span class="text-secondary text-body-sm">/hari</span>
+</div>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-body-md hover:opacity-90">Booking</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow transition-all group border border-outline-variant">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant and creative cafe workspace in a trendy district. The space features lush indoor plants, eclectic artwork, and long communal tables designed for laptop use. The lighting is warm and inviting, perfect for freelancers seeking a relaxed but professional vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDysQE8Ew10lxzIwDZdUngVD7HcWsCSZnnTgTFWrF-iGHD3RNTu8Vk4VEbgxk_CIh5Go7r32skfAgq2TK2sM8Rs9c2gcY18-vHU6KKxTydI1IfkC-_KgxtGmnCzBi4TDceW5O4QrdID7RzpOevzQsQdS396S4gKUqq99QXq_ucdRd88i2Lg7bwC_yhRvv9JYNtOk1nI62j7M0ns_P1lsHM6Y3Iqezwu9VgY-QxWPnlTz-QcaNrJzqc906e0KdUf_DDnQY13bXvYW4va"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-body-sm font-bold flex items-center gap-1">
+<div class="w-2 h-2 bg-tertiary-container rounded-full"></div>
+                                Available Today
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-on-surface">Kopi &amp; Kerja SCBD</h3>
+<div class="flex items-center gap-1 text-on-surface font-bold">
+<span class="material-symbols-outlined text-primary scale-75" style="font-variation-settings: 'FILL' 1;">star</span>
+                                    4.7
+                                </div>
+</div>
+<p class="text-secondary font-body-sm text-body-sm mb-4">Fairgrounds, SCBD Lot 14, Jakarta</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Quiet Zone</span>
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Free Coffee</span>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-bold text-h3">Rp 50k</span>
+<span class="text-secondary text-body-sm">/hari</span>
+</div>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-body-md hover:opacity-90">Booking</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow transition-all group border border-outline-variant">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, minimalist tech hub with high-end workstation setups, ergonomic furniture, and soundproof meeting rooms. The color palette is composed of blues and grays, emphasizing a focused, professional environment with advanced technology integration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXMUsDWMZbD-VgAdESJPHAayEiP4w1iEX2lKE5Hnb9kLzftKVf9vMz20FEZiarZ_ABkXoAxri-3hWgSyJEZqK2f4UP38s1qLCcyw-04G7BKAbUeK3WJWGJ6Rm1wFUxvTw2ez8QE1xj3KPR1OIb9px44aaEkhdvWD4ySTxFe0osdSmqMFcZtnxHVX5M6gtH5dR7aFJKN3THsF4RLlJVbVknqIyDIk9ji-BfEyjTob3JOVoy8upi2Pz0iigpyijkB0vYJeeLdVdQxC6L"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-body-sm font-bold flex items-center gap-1">
+<div class="w-2 h-2 bg-tertiary-container rounded-full"></div>
+                                Available Today
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-on-surface">Nomad Hub Kemang</h3>
+<div class="flex items-center gap-1 text-on-surface font-bold">
+<span class="material-symbols-outlined text-primary scale-75" style="font-variation-settings: 'FILL' 1;">star</span>
+                                    4.8
+                                </div>
+</div>
+<p class="text-secondary font-body-sm text-body-sm mb-4">Jl. Kemang Raya No. 88, Jakarta Selatan</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Rooftop Access</span>
+<span class="px-2 py-1 bg-surface-container text-secondary font-body-sm rounded">Printing</span>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<span class="text-primary font-bold text-h3">Rp 60k</span>
+<span class="text-secondary text-body-sm">/hari</span>
+</div>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-lg font-body-md hover:opacity-90">Booking</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface mt-auto">
+<div class="w-full py-stack-lg px-gutter flex flex-col md:flex-row justify-between items-center max-w-container-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2 mb-6 md:mb-0">
+<div class="text-h3 font-h3 text-primary">HubSpace</div>
+<p class="font-body-sm text-body-sm text-secondary">© 2024 HubSpace. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Kebijakan Privasi</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Bantuan</a>
+</div>
+</div>
+</footer>
+<script>
+        function handleLocation() {
+            const btn = document.getElementById('locationBtn');
+            const icon = document.getElementById('btnIcon');
+            const text = document.getElementById('btnText');
+            const reveal = document.getElementById('searchReveal');
+
+            // 1. Loading State
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+            icon.innerText = 'sync';
+            icon.classList.add('spinner');
+            text.innerText = 'Melacak...';
+
+            // Simulate Detection
+            setTimeout(() => {
+                // Determine success or error randomly for demonstration
+                const isSuccess = Math.random() > 0.2;
+
+                if (isSuccess) {
+                    // 2. Success State
+                    btn.classList.remove('bg-primary', 'opacity-80', 'cursor-not-allowed');
+                    btn.classList.add('bg-tertiary-container');
+                    icon.classList.remove('spinner');
+                    icon.innerText = 'check_circle';
+                    text.innerText = 'Lokasi Terdeteksi';
+                    
+                    // Reveal hidden search area
+                    reveal.classList.remove('hidden');
+                } else {
+                    // 3. Error State
+                    btn.classList.remove('bg-primary', 'opacity-80', 'cursor-not-allowed');
+                    btn.classList.add('bg-error');
+                    icon.classList.remove('spinner');
+                    icon.innerText = 'error';
+                    text.innerText = 'Gagal Melacak';
+
+                    // Reset after 2 seconds
+                    setTimeout(() => {
+                        btn.classList.remove('bg-error');
+                        btn.classList.add('bg-primary');
+                        icon.innerText = 'location_on';
+                        text.innerText = 'Deteksi Lokasi Saya';
+                        btn.classList.remove('opacity-80', 'cursor-not-allowed');
+                    }, 2000);
+                }
+            }, 1500);
+        }
+    </script>
+</body></html>
